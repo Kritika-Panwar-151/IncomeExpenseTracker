@@ -1,7 +1,7 @@
 
-# Income & Expense Tracker
+# Income and Expense Tracker
 
-The Income & Expense Tracker is a responsive web application that helps users manage their money by recording income and expenses. It displays total income, total expenses and the current balance.
+The Income and Expense Tracker is a responsive web application that helps users manage their money by recording income and expenses. It displays total income, total expenses and the current balance.
 
 ## Features
 
